@@ -1,0 +1,31 @@
+{
+  "name": "og-preview-check",
+  "version": "1.0.0",
+  "description": "Check how your link looks when shared on X, LinkedIn, WhatsApp or Slack: Open Graph and Twitter tags, image size and reachability, and the SPA trap where tags only exist after JavaScript runs.",
+  "type": "module",
+  "bin": {
+    "og-preview-check": "bin/og-preview-check.js"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "open-graph",
+    "og-image",
+    "twitter-card",
+    "seo",
+    "social",
+    "preview",
+    "meta-tags",
+    "vite",
+    "react"
+  ],
+  "license": "MIT"
+}
